@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+
+# Apenas para rodar os testes (tests/)
+pytest
+httpx
